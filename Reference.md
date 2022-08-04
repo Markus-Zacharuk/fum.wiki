@@ -1,0 +1,48 @@
+# Overview
+...
+
+# Function Calls
+```python
+(int int) -> int
+f x y =
+    return x + y
+```
+```python
+int -> int
+faculty n =
+    if n < 1:
+        return 0
+    result :int = 0
+    for i in 1 .. n:
+        result += i
+    return result
+```
+# Type System
+## Simple types or "Plain old Data" (PoD)
+PoDs are like PoDs in C (Structs).
+```python
+() -> type
+Coordinate'2d = return type (flt flt) (x y)
+
+(flt flt) -> Coordinate'2d
+Coordinate'2d x y = return (x y)
+# This type signature should work too:
+# ((flt flt) (flt flt)) -> (flt flt)
+(Coordinate'2d Coordinate'2d) -> Coordinate'2d
++ a b =
+    return Coordinate'2d (a.x + a.x) (a.y + b.y)
+    # Other way to construct Coordinate2d:
+    return ((a.x + a.x) (a.y + b.y)) # Compiler should warn if code is not reacheable like here.
+```
+## Complex Data Types requiring Indiretion
+Indirection is typically realized with pointers (in C).
+### Recursive Type: Linked list
+```python
+() -> type
+Linked'List = return type ((flt Linked'List) | (flt nil)) (value next)
+
+# Funny how the type of Linked'List dperfectyle descripes the types of the arguments needed to construct a Linked'List!
+# If this is hard to understand, examples of using this constructor can be added.
+Linked'List -> Linked'List
+Linked'List value next = return (value next)
+```
