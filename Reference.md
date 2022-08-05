@@ -15,13 +15,15 @@ x = add (add (add 1 2) (add 3 4))
 # Carefull! Here sub is the first argument to add! 3 is the third argument.
 x = sub add 2 3
 ```
+
 ## Everything is a Function.
 Well, in fun not literally everything is a function, but it's more on the function-everything-y side.
 * A variable is a function wich takes zero arguments, but returns a value.
 * There is no special syntax to declare a type. Instead types get created by a call to the built-in function 'type'.
 * * A type (like a user defined struct/class in C++) is a function that returns a type.
-* * A templated type (to use C++-lang here) is a functions that takes at least one argument and returns a type.
-# Function Calls
+* * A templated type (to use C++-lang here) is a function that takes at least one argument and returns a type.
+
+## Function Calls
 ```python
 (int int) -> int
 f x y =
