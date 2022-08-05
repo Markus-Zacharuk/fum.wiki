@@ -10,7 +10,7 @@ Yeah let's handle this subject that mathematitians and philosophers, but especia
 # Functions
 ## Calling syntax
 A function get's called lambda-ish:
-```python
+```
 # 'add' is the function that get's called with arguments '2' and '3'
 x = add 2 3
 # Nest function calls by grouping with parenthesis
@@ -29,12 +29,13 @@ Well, in fun not literally everything is a function, but it's more on the functi
 * Other things too can be seen as functions, but they make no difference in understanding fun.
 
 ## Function Calls
-```python
+```
 (int int) -> int
 f x y =
     return x + y
 ```
-```python
+
+```
 int -> int
 faculty n =
     if n < 1:
@@ -58,7 +59,7 @@ x : int = macro'example (+ 1 2
 Procedural code can be implemented using macros. This is as of now discouraged.
 # Type System
 ## Declarations of Types of Variables can be inlined.
-```python
+```
 x :int = 3
 # Above is preferred over:
 nil -> int
@@ -79,7 +80,7 @@ z :int = x.1
 ```
 ## Simple types or "Plain old Data" (PoD)
 PoDs are like PoDs in C (Structs).
-```python
+```
 () -> type
 Coordinate'2d = return type (flt flt) (x y)
 
