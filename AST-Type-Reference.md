@@ -1,5 +1,6 @@
 # Introduction
-I am using C++ templates to describe the templated types. A Compiler can instantiate these templates to C-Structs. Maybe use macro-templates?
+Note that the C Code describes the ast as it may be parsed, but more importandly how it is represented at runtime and is handled in C ABI.
+Note also to not mistake an ast type with it's value type.
 
 # C Implementation
 
