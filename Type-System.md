@@ -1,7 +1,7 @@
 # Primitive Types
 
-> Integers
-> > i64, i32, i16, i8 for signed intgers with xy bits in ixy.
+* Integers
+* * i64, i32, i16, i8 for signed intgers with xy bits in ixy.
 > > u64, u32, u16, u8 for unsigned intgers with xy bits in uxy.
 > > int for multi-precision integer (whole number).
 > > > gmp is a good multi-precision library.
