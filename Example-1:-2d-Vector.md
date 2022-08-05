@@ -12,4 +12,29 @@ distance a b = |a - b|
 
 Vector'2d -> f64
 || a = sqrt ((a.x ** 2) + (a.y ** 2))
+
+Particle :type = type (Vector'2d Vector'2d f64 f64) (position velocity mass radius)
+
+([Particle] f64) -> [Particle]
+move'particles particles delta'time =
+    # Let's signal to the compiler, that it may mutate 'particles' instead of the result. 
+    # It still needs to check if it doesn't change the the programs semantic.
+    result :[Particle] = particles
+    for particle in result:
+        particle.position += particle.velocity * delta'time
+    return result
+
+(Particle Particle) -> (Particle Particle)
+collide'particles a b =
+    f64 unit'normal = 
+
+[Particle] -> [Particle]
+move'particles particles delta'time =
+collide'particles particles =
+    result :[Particle] = particles
+    last'index :u64 = ((len result) - 1)
+    for i in 0 .. last'index:
+        for j in i+1 .. last'index:
+            
+
 ```
