@@ -21,15 +21,14 @@ struct Variant
 
 ## BinOp
 ```
-Bin'Op'Value'Type : type = type 
 type -> type
 BinOp T = type (T T) (lhs rhs)
 ```
+
 ```C
-template <class T>
 struct BinOp
 {
-    T lhs, rhs;
+    Variant lhs, rhs;
 };
 ```
 
@@ -38,3 +37,9 @@ struct BinOp
 type -> type
 UnOp T = type (T) (rhs)
 ```
+
+```C
+struct UnOp
+{
+    Variant rhs;
+};
