@@ -40,6 +40,17 @@ faculty n =
         result += i
     return result
 ```
+## Macros and the type `ast`
+Macros are functions that accept the type `ast`. A function may have `ast` for one or more arguments and any other types for other arguments. As fun get's more mature, it's ast and how to handle it get's more specified.
+A very simple way to handle the ast is to put the `ast` argument into normal code:
+```
+ast -> ast
+macro'example ast'argument =
+    # 
+    ast'argument ast'argument))
+x : int = macro'example (+ 1 2
+# get's evaluated to    (+ 1 2 (+ 1 2))
+```
 # Type System
 ## Declarations of Types of Variables can be inlined.
 ```python
