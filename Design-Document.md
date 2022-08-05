@@ -66,7 +66,7 @@ x = 3
 ```
 ## Tuples
 Even single variables are tuples: tuples of size 1, that only have one element. In this case, the parenthesis can be left out: `(a)` = `a`. This holds true especially for function type declarations.
-The empty tuple is special it can be written as `()` or `nil`. (nil) is not the same as nil. A use of this may at some point be discovered.
+The empty tuple is special it can be written as `()` or `nil`. `(nil)` is not the same as `nil`. A use of this may at some point be discovered.
 ## The Type Constructor
 The function `type` creates a new type:
 ```
