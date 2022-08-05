@@ -69,7 +69,7 @@ some'function =
     number = double'the'number number
 ```
 The reference to the variable that is assigned the result of a function call can be passed as reference a version of the compiled function. So the example can be compiled to this C code:
-```
+```C
 // This is the standard version that can be called in case the optimization is not possible.
 int double_the_number(int number) 
 { 
