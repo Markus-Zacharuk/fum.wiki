@@ -15,9 +15,28 @@ struct Variant
     enum Type;
     void * value;
 };
+
+struct String
+{
+    unsigned int length;
+    // A c-string.
+    char * value;
+}
 ```
 
 # Reference
+
+## Symbol
+```
+Symbol :type = type string name
+```
+
+```C
+struct Symbol
+{
+    String name;
+}
+```
 
 ## BinOp
 ```
