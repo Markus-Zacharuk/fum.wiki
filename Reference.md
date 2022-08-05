@@ -13,7 +13,7 @@ faculty n =
     if n < 1:
         return 0
     result :int = 0
-    for i in 1 .. n:
+    for i :int in 1 .. n:
         result += i
     return result
 ```
@@ -45,4 +45,14 @@ Linked'List = return type ((flt Linked'List) | (flt nil)) (value next)
 # If this is hard to understand, examples of using this constructor can be added.
 Linked'List -> Linked'List
 Linked'List value next = return (value next)
+```
+# Optimizations
+## Inline Mutating State
+In C you can pass a pointer of type T to a function, and this function can then mutate the state of the pointed to (referenced) value.
+Let's look at an example:
+``` C
+void double_the_number(int * number) 
+{ 
+    *number += *number; return; 
+}
 ```
