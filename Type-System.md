@@ -10,7 +10,7 @@
 * * f64, f32, f16 for xy bit floating point numbers in fxy
 
 * Booleans
-* * true and false like in C.
+* * bool with the values true and false like in C.
 
 # Declarations of Types of Variables can be inlined.
 
