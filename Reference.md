@@ -81,7 +81,7 @@ void double_the_number(int * number)
     *number = *number * 2;
     return; 
 }
-void some'function()
+void some_function()
 {
     int number = 23;
     double_the_number(&number);
