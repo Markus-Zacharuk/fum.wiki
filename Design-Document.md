@@ -41,6 +41,16 @@ faculty n =
     return result
 ```
 # Type System
+## Declarations of Types of Variables can be inlined.
+```python
+x :int = 3
+# Above is preferred over:
+nil -> int
+x = 3
+```
+## Tuples
+Even single variables are tuples: tuples of size 1, that only have one element. In this case, the parenthesis can be left out: `(a)` = `a`. This holds true especially for function type declarations.
+The empty tuple is special it can be written as `()` or `nil`.
 ## Simple types or "Plain old Data" (PoD)
 PoDs are like PoDs in C (Structs).
 ```python
