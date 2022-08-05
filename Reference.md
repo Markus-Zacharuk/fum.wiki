@@ -6,7 +6,7 @@ Yeah let's handle this subject that mathematitians and philosophers, but especia
 # Functions
 ## Calling syntax
 A function get's called lambda-ish:
-```
+```nim
 # 'add' is the function that get's called with arguments '2' and '3'
 x = add 2 3
 # Nest function calls by grouping with parenthesis
