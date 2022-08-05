@@ -22,6 +22,7 @@ Well, in fun not literally everything is a function, but it's more on the functi
 * There is no special syntax to declare a type. Instead types get created by a call to the built-in function 'type'.
 * * A type (like a user defined struct/class in C++) is a function that returns a type.
 * * A templated type (to use C++-lang here) is a function that takes at least one argument and returns a type.
+* Other things too can be seen as tuples, but they make no difference in understanding fun.
 
 ## Function Calls
 ```python
