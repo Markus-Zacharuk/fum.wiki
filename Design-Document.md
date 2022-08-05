@@ -62,6 +62,16 @@ x = 3
 ## Tuples
 Even single variables are tuples: tuples of size 1, that only have one element. In this case, the parenthesis can be left out: `(a)` = `a`. This holds true especially for function type declarations.
 The empty tuple is special it can be written as `()` or `nil`.
+## The Type Constructor
+The function `type` creates a new type:
+```
+# The first tuple defines the type structur. The second tuple defines names for access.
+rational :type = type (int int) (top bottom)
+x :rational = (12 13)
+y :int = x.top
+# Normal indexing works too.
+z :int = x.1
+```
 ## Simple types or "Plain old Data" (PoD)
 PoDs are like PoDs in C (Structs).
 ```python
