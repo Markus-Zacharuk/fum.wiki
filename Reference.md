@@ -87,3 +87,4 @@ void some_function()
     double_the_number(&number);
 }
 ```
+A point to add: This should in theory work even if a reference get's passed from function to function (deep into the stack trace).
