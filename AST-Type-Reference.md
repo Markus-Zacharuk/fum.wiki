@@ -21,6 +21,7 @@ struct Variant
 
 ## BinOp
 ```
+Bin'Op'Value'Type : type = type 
 type -> type
 BinOp T = type (T T) (lhs rhs)
 ```
