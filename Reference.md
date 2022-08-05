@@ -1,6 +1,23 @@
 # Overview
 ...
-
+# Principles
+## Intensionality versus Extensionality
+Yeah let's handle this subject that mathematitians and philosophers, but especially mathematitians like so much.
+# Functions
+## Calling syntax
+A function get's called lambda-ish:
+```
+# 'add' is the function that get's called with arguments '2' and '3'
+x = add 2 3
+# Nest function calls by grouping with parenthesis
+x = add 1 (add 2 3)
+x = add (add (add 1 2) (add 3 4))
+# Carefull! Here sub is the first argument to add! 3 is the third argument.
+x = sub add 2 3
+```
+## Everything is a Function.
+Well, in fun not literally everything is a function, but it's more on the function-everything-y side.
+* A variable is a function wich takes zero arugment, but returns a value.
 # Function Calls
 ```python
 (int int) -> int
