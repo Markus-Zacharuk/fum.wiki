@@ -5,8 +5,10 @@
 > > u64, u32, u16, u8 for unsigned intgers with xy bits in uxy.
 > > int for multi-precision integer (whole number).
 > > > gmp is a good multi-precision library.
+
 > Floating Point Numbers
 > > f64, f32, f16 for xy bit floating point numbers in fxy
+
 > Booleans
 > > true and false like in C.
 
