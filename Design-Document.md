@@ -1,7 +1,3 @@
-
-# Principles
-## Intensionality versus Extensionality
-Yeah let's handle this subject that mathematitians and philosophers, but especially mathematitians like so much.
 # Functions
 ## Calling syntax
 A function get's called lambda-ish:
