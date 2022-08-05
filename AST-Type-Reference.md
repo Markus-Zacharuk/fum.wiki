@@ -14,7 +14,7 @@ struct Variant
 {
     enum Type;
     void * value;
-}
+};
 ```
 
 # Reference
