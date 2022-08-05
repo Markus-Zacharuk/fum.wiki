@@ -1,5 +1,8 @@
 # Overview
-...
+## Strengths
+Mathematical stringency combined with the ease of having mutability in one level (that of a function body).
+## Limitations
+Handling very mutable state machine models. Building an asynchronous server might be hard to implement as of now like other examples. Though it using a database application and talking to it in fun might change things. Even better if that database would be written in fun and offered an interface fitting to fun's style.
 # Principles
 ## Intensionality versus Extensionality
 Yeah let's handle this subject that mathematitians and philosophers, but especially mathematitians like so much.
@@ -51,6 +54,7 @@ macro'example ast'argument =
 x : int = macro'example (+ 1 2
 # get's evaluated to    (+ 1 2 (+ 1 2))
 ```
+Procedural code can be implemented using macros. This is as of now discouraged.
 # Type System
 ## Declarations of Types of Variables can be inlined.
 ```python
@@ -142,3 +146,5 @@ void some_function()
 }
 ```
 A point to add: This should in theory work even if a reference get's passed from function to function (deep into the stack trace). Function arguments are immutable.
+## Writing C in fun
+As of now, the general idea is to compile fun to C and then compile this C Code. There are things just better written in C. putting it into the compiled C code should be easy. Checking it while compiling fun is otherwise hard. Upside is that it's not C++!
