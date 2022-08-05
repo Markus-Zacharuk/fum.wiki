@@ -19,8 +19,8 @@ x = sub add 2 3
 Well, in fun not literally everything is a function, but it's more on the function-everything-y side.
 * A variable is a function wich takes zero arguments, but returns a value.
 * There is no special syntax to declare a type. Instead types get created by a call to the built-in function 'type'.
-** A type (like a user defined struct/class in C++) is a function that returns a type.
-** A templated type (to use C++-lang here) is a functions that takes at least one argument and returns a type.
+* * A type (like a user defined struct/class in C++) is a function that returns a type.
+* * A templated type (to use C++-lang here) is a functions that takes at least one argument and returns a type.
 # Function Calls
 ```python
 (int int) -> int
