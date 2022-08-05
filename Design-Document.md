@@ -96,11 +96,11 @@ Coordinate'2d x y = return (x y)
 ## Complex Data Types requiring Indiretion
 Indirection is typically realized with pointers (in C).
 ### Recursive Type: Linked list
-```python
-() -> type
-Linked'List = return type ((flt Linked'List) | (flt nil)) (value next)
+Types can be 'or'd' with `|` like in EBNF.
+```
+Linked'List :type = type ((flt Linked'List) | (flt nil)) (value next)
 
-# Funny how the type of Linked'List dperfectyle descripes the types of the arguments needed to construct a Linked'List!
+# Funny how the type of Linked'List perfectly descripes the types of the arguments needed to construct a Linked'List!
 # If this is hard to understand, examples of using this constructor can be added.
 Linked'List -> Linked'List
 Linked'List value next = return (value next)
