@@ -1,4 +1,5 @@
 # Overview
+This document is right now the result of throwing the rules of fun together. A more structured version of this may result later on.
 ## Strengths
 Mathematical stringency combined with the ease of having mutability in one level (that of a function body).
 ## Limitations
