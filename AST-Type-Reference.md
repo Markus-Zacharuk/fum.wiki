@@ -8,6 +8,13 @@ I am using C++ templates to describe the templated types. A Compiler can instant
 type -> type
 BinOp T = type (T T) (lhs rhs)
 ```
+```C
+template <class T>
+struct BinOp
+{
+    T lhs, rhs;
+};
+```
 
 ## UnOp
 ```
