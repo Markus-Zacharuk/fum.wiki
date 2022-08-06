@@ -21,7 +21,7 @@ Vector'2d -> f64
 Vector'2d -> Vector'2d
 normalize a =
     f64 length = |a|
-    return Vector'2d (a.x / length)
+    return Vector'2d (a.x / length) (a.y / length)
 
 Particle :type = type (Vector'2d Vector'2d f64 f64) (position velocity mass radius)
 
