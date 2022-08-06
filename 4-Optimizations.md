@@ -10,7 +10,7 @@ void double_the_number(int * number)
 }
 ```
 Now in fun:
-```haskell
+```
 int -> int
 double'the'number number = return number * 2
 
