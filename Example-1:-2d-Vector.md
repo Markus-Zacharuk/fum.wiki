@@ -6,12 +6,22 @@ Vector'2d : type = type (f64 f64) (x y)
 - a b = Vector'2d (a.x - b.x) (a.y - b.y)
 * a b = Vector'2d (a.x * b.x) (a.y * b.y)
 
+
+(Vector'2d f64) -> Vector'2d
+* a s = Vector'2d (a.x * s) (a.y * s)
+/ a s = Vector'2d (a.x / s) (a.y / s)
+
 (Vector'2d Vector2'd) -> f64
 `x` a b = ((a.x * b.y) - (b.x * a.y))
 distance a b = |a - b|
 
 Vector'2d -> f64
 || a = sqrt ((a.x ** 2) + (a.y ** 2))
+
+Vector'2d -> Vector'2d
+normalize a =
+    f64 length = |a|
+    return Vector'2d (a.x / length)
 
 Particle :type = type (Vector'2d Vector'2d f64 f64) (position velocity mass radius)
 
