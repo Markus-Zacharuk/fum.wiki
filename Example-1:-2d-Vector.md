@@ -36,7 +36,28 @@ move'particles particles delta'time =
 
 (Particle Particle) -> (Particle Particle)
 collide'particles a b =
-    f64 unit'normal = 
+    if distance b.poistion a.position > a.radius + b.radius:
+        return (a b)
+
+    Vector'2d unit'normal = normalize (a.position - b.position)
+    Vector'2d unit'tangent = Vector'2d -unit'normal.y unit'normal.x
+    
+    f64 an = unit'normal `x` a.velocity
+    f64 at = unit'tangent `x` a.velocity
+    f64 bn = unit'normal `x` b.velocity
+    f64 bt = unit'tangent `x` b.velocity
+
+    f64 anp = (an * (a.mass - b.mass) + 2.0 * b.mass * bn) / (a.mass + b.mass)
+    f64 atp = at
+    f64 bnp = (bn * (a.mass - b.mass) + 2.0 * a.mass * an) / (a.mass + b.mass)
+    f64 btp = bt
+
+    Vector'2d a'result = a
+    a'result.velocity = anp * unit'normal + atp + unit'tangent
+    Vector'2d b'result = b
+    b'result.velocity = bnp * unit'normal + btp + unit'tangent
+
+    return (a'result b'result)
 
 [Particle] -> [Particle]
 move'particles particles delta'time =
