@@ -1,3 +1,10 @@
+# Introduction
+
+Warning: This code is not tested. I simply converted a graphical simulation from c++ to fun.
+
+# Code
+
+
 ```
 Vector'2d : type = type (f64 f64) (x y)
 
@@ -34,8 +41,8 @@ move'particles particles delta'time =
         particle.position += particle.velocity * delta'time
     return result
 
-(Particle Particle) -> (Particle Particle)
-collide'particles a b =
+(Particle Particle) -> ( Vector'2d Vector'2d)
+`collide'with` a b =
     if distance b.poistion a.position > a.radius + b.radius:
         return (a b)
 
@@ -52,20 +59,29 @@ collide'particles a b =
     f64 bnp = (bn * (a.mass - b.mass) + 2.0 * a.mass * an) / (a.mass + b.mass)
     f64 btp = bt
 
-    Vector'2d a'result = a
-    a'result.velocity = anp * unit'normal + atp + unit'tangent
-    Vector'2d b'result = b
-    b'result.velocity = bnp * unit'normal + btp + unit'tangent
-
-    return (a'result b'result)
+    return ((anp * unit'normal + atp + unit'tangent) (bnp * unit'normal + btp + unit'tangent))
 
 [Particle] -> [Particle]
-move'particles particles delta'time =
 collide'particles particles =
     result :[Particle] = particles
     last'index :u64 = ((len result) - 1)
     for i in 0 .. last'index:
         for j in i+1 .. last'index:
+            (result[i].velocity result[j].velocity) = result[i] `collide'with` result[j]
+    return result
             
+i64 -> [Particle]
+create'particles number =
+    [Particle] result
+    for i in 1 .. number:
+        append result (particle (random'float -1000.0 1000.0) (random'float -100.0 100.0) 10.0 10.0)
+    return result
+
+nil -> nil
+main =
+    [Particle] particles = create'particles 1000
+    while true:
+        particles = move'particles particles 1.0
+        particles = collides'particles particles
 
 ```
