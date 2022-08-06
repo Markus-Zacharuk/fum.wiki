@@ -44,7 +44,7 @@ move'particles particles delta'time =
 (Particle Particle) -> ( Vector'2d Vector'2d)
 `collide'with` a b =
     if distance b.poistion a.position > a.radius + b.radius:
-        return (a b)
+        return (a.velocity b.velocity)
 
     Vector'2d unit'normal = normalize (a.position - b.position)
     Vector'2d unit'tangent = Vector'2d -unit'normal.y unit'normal.x
