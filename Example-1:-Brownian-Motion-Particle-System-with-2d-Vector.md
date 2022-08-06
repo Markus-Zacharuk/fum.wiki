@@ -36,7 +36,7 @@ Particle :type = type (Vector'2d Vector'2d f64 f64) (position velocity mass radi
 move'particles particles delta'time =
     # Let's signal to the compiler, that it may mutate 'particles' instead of the result. 
     # It still needs to check if it doesn't change the the programs semantic.
-    result :[Particle] = particles
+    [Particle] result = particles
     for particle in result:
         particle.position += particle.velocity * delta'time
     return result
@@ -63,8 +63,8 @@ move'particles particles delta'time =
 
 [Particle] -> [Particle]
 collide'particles particles =
-    result :[Particle] = particles
-    last'index :u64 = ((len result) - 1)
+    [Particle] result = particles
+    u64 last'index = ((len result) - 1)
     for i in 0 .. last'index:
         for j in i+1 .. last'index:
             (result[i].velocity result[j].velocity) = result[i] `collide'with` result[j]
