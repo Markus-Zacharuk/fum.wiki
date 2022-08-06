@@ -49,4 +49,4 @@ x : int = macro'example (+ 1 2
 Procedural code can be implemented using macros. This is as of now discouraged.
 
 # Evaluation Convention
-A function call evaluates the arguments from left to right. Compilers can differ from this (e.g. for optimization) if the function call results to the same output.
+A function call evaluates the arguments from left to right before it evaluates it's body and after that returns the resulting value. Compilers can differ from this (e.g. for optimization) if the function call results to the same output.
