@@ -6,7 +6,7 @@ Warning: This code is not tested. I simply converted a graphical simulation from
 
 
 ```
-Vector'2d : type = type (f64 f64) (x y)
+type Vector'2d = type (f64 f64) (x y)
 
 (Vector'2d Vector2'd) -> Vector'2d
 + a b = Vector'2d (a.x + b.x) (a.y + b.y)
