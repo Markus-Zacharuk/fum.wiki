@@ -1,4 +1,4 @@
-See https://de.wikipedia.org/wiki/Ackermannfunktion
+See https://de.wikipedia.org/wiki/Ackermannfunktion.
 This example shows argument decomposition. This is the Haskell example from wikipedia:
 ```
 ack 0 m = m+1
